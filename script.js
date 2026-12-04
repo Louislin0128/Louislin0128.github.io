@@ -131,25 +131,100 @@ const text={
 const root=document.documentElement;
 let language=localStorage.getItem('portfolio-language')||'zh';
 let theme=localStorage.getItem('portfolio-theme')||'light';
+Object.assign(text.zh,{
+  honorsKicker:'榮譽紀錄',honorsPageTitle:'榮譽檔案',honorsTabsLabel:'切換學習階段',honorsProgramming:'程式競賽',honorsProjectCompetition:'專題競賽'
+});
+Object.assign(text.en,{
+  honorsKicker:'HONORS ARCHIVE',honorsPageTitle:'Honors',honorsTabsLabel:'Switch education stage',honorsProgramming:'Programming Competitions',honorsProjectCompetition:'Project Competitions'
+});
+Object.assign(text.zh,{
+  honorsAltHighSchoolPhoto:'沙鹿高工畢業典禮合照',honorsAltTupc2021Team:'2021 TUPC 隊伍於會場合影',honorsAltTupc2021Gold:'2021 ICPC Asia-Taipei National Contest for Technology Universities 金獎證書',honorsAltTupc2021Second:'2021 ICPC Asia-Taipei National Contest for Technology Universities 第二名證書',honorsAltTupc2020:'2020 ICPC Taiwan National Contest for Technology Universities 佳作證書',honorsAltTupc2023Silver:'2023 ICPC Taiwan Technology University Programming Contest 銀牌證書',honorsAltTupc2023Team:'2023 TUPC 銀牌隊伍與競賽會場合影',honorsAltIcpcTaipeiTeam:'ICPC Asia Taipei Regional 2021 銅牌得獎團隊與獎牌合影',honorsAltIcpcTaipeiBronze:'ICPC Asia Taipei Regional 銅牌證書',honorsAltIcpcTaoyuan2022:'2022 ICPC Asia Taoyuan Regional 佳作證書',honorsAltIcpcTaoyuan2023:'2023 ICPC Asia Taoyuan Regional 佳作證書',honorsAltProjectCampus:'110-2 校園創意發想提案競賽智慧生活類特優獎狀',honorsAltProjectDepartment:'2022 電腦與通訊工程系專題競賽第二名獎狀',honorsAltProjectCollege:'2022 電資學院學生實務專題競賽資通訊組佳作獎狀',honorsAltProjectIct:'2022 第 27 屆大專校院資訊應用服務創新競賽佳作獎狀',honorsAltProjectInterdisciplinary:'2022 智慧創新暨跨域整合創作競賽值得注目獎證書',honorsAltAcademicFirst:'大學學業成績全班第一名獎狀（已遮蔽識別碼）',honorsAltAcademicSecond:'大學學業成績全班第二名獎狀（已遮蔽識別碼）',honorsAltAcademicGraduation:'大學畢業學業成績全班第一名獎狀（已遮蔽識別碼）',honorsAltAicupStage:'2024 AI CUP 模型組銅牌頒獎合影',honorsAltAicupCertificate:'教育部 2024 AI CUP 模型組銅牌獎狀（已遮蔽識別碼）',    honorsAltTupc2022Honorable:'2022 TUPC 成就證明',honorsAltTupc2022RegionalTeam:'2022 TUPC 賽事隊伍合照',honorsAltNcpc2021Participation:'2021 年度全國大專電腦軟體設計競賽決賽參賽證明',honorsAltProjectInterdisciplinaryAttendance:'2022 全國大專校院智慧創新暨跨域整合創作競賽參賽證明',honorsAltAcademic108S1:'108 學年度第 1 學期全班第一名獎狀，學號與獎狀字號已遮蔽',honorsAltAcademic108S2:'108 學年度第 2 學期全班第一名獎狀，學號與獎狀字號已遮蔽',honorsAltAcademic109S1:'109 學年度第 1 學期全班第一名獎狀，學號與獎狀字號已遮蔽',honorsAltAcademic109S2:'109 學年度第 2 學期全班第一名獎狀，學號與獎狀字號已遮蔽',honorsAltAcademic110S1:'110 學年度第 1 學期全班第二名獎狀，學號與獎狀字號已遮蔽',honorsAltAcademic110S2:'110 學年度第 2 學期全班第二名獎狀，學號與獎狀字號已遮蔽',honorsAltAcademicGraduationIndividual:'大學畢業班級第一名學業獎狀，獎狀字號已遮蔽',honorsLightboxClose:'關閉',honorsLightboxCloseLabel:'關閉圖片放大檢視',honorsLightboxDialog:'獎狀與照片放大檢視'
+});
+Object.assign(text.en,{
+  honorsAltHighSchoolPhoto:'Graduation ceremony group photo at Shalu Industrial High School',honorsAltTupc2021Team:'The 2021 TUPC team at the contest venue',honorsAltTupc2021Gold:'Gold Award certificate, 2021 ICPC Asia-Taipei National Contest for Technology Universities',honorsAltTupc2021Second:'Second Place certificate, 2021 ICPC Asia-Taipei National Contest for Technology Universities',honorsAltTupc2020:'Honorable Mention certificate, 2020 ICPC Taiwan National Contest for Technology Universities',honorsAltTupc2023Silver:'Silver Award certificate, 2023 ICPC Taiwan Technology University Programming Contest',honorsAltTupc2023Team:'The 2023 TUPC Silver Award team at the contest venue',honorsAltIcpcTaipeiTeam:'The ICPC Asia Taipei Regional 2021 Bronze Award team with the award',honorsAltIcpcTaipeiBronze:'Bronze Award certificate, ICPC Asia Taipei Regional',honorsAltIcpcTaoyuan2022:'Honorable Mention certificate, 2022 ICPC Asia Taoyuan Regional',honorsAltIcpcTaoyuan2023:'Honorable Mention certificate, 2023 ICPC Asia Taoyuan Regional',honorsAltProjectCampus:'Special Excellence Award certificate, 110-2 Campus Innovation Proposal Competition, Smart Living category',honorsAltProjectDepartment:'Second Place certificate, 2022 Department of Computer and Communication Engineering Project Competition',honorsAltProjectCollege:'Honorable Mention certificate, 2022 EECS College Student Project Competition, ICT Group',honorsAltProjectIct:'Excellent Work certificate, 27th International ICT Innovative Services Awards 2022',honorsAltProjectInterdisciplinary:'Noteworthy Award certificate, 2022 Intelligent Innovation and Interdisciplinary Creation Contest',honorsAltAcademicFirst:'University academic award certificate for first place in class; personal identifiers redacted',honorsAltAcademicSecond:'University academic award certificate for second place in class; personal identifiers redacted',honorsAltAcademicGraduation:'Graduation academic award certificate for first place in class; personal identifiers redacted',honorsAltAicupStage:'2024 AI CUP Model Development Session Bronze Award ceremony photo',honorsAltAicupCertificate:'Ministry of Education 2024 AI CUP Model Development Session Bronze Award certificate; personal identifier redacted',    honorsAltTupc2022Honorable:'2022 TUPC Certificate of Achievement',honorsAltTupc2022RegionalTeam:'The 2022 TUPC team at the event',honorsAltNcpc2021Participation:'Participation certificate for the 2021 National Collegiate Programming Contest final',honorsAltProjectInterdisciplinaryAttendance:'Participation certificate for the 2022 Intelligent Innovation and Interdisciplinary Creation Contest',honorsAltAcademic108S1:'Academic certificate for first in class in semester 1 of AY 2019–20; student ID and certificate number redacted',honorsAltAcademic108S2:'Academic certificate for first in class in semester 2 of AY 2019–20; student ID and certificate number redacted',honorsAltAcademic109S1:'Academic certificate for first in class in semester 1 of AY 2020–21; student ID and certificate number redacted',honorsAltAcademic109S2:'Academic certificate for first in class in semester 2 of AY 2020–21; student ID and certificate number redacted',honorsAltAcademic110S1:'Academic certificate for second in class in semester 1 of AY 2021–22; student ID and certificate number redacted',honorsAltAcademic110S2:'Academic certificate for second in class in semester 2 of AY 2021–22; student ID and certificate number redacted',honorsAltAcademicGraduationIndividual:'Graduation academic certificate for first in class; certificate number redacted',honorsLightboxClose:'Close',honorsLightboxCloseLabel:'Close image enlargement',honorsLightboxDialog:'Enlarged award certificate or photo'
+});
 function renderAwards(){
   const stages=document.querySelectorAll('[data-award-stage]');
   if(!stages.length||!Array.isArray(window.awardsData))return;
+  const escapeHTML=value=>String(value??'').replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
   stages.forEach(container=>{
-    const entries=window.awardsData.filter(entry=>entry.stage===container.dataset.awardStage);
+    const category=container.dataset.awardCategory;
+    const entries=window.awardsData.filter(entry=>entry.stage===container.dataset.awardStage&&(!category||entry.category===category));
     if(!entries.length){container.innerHTML=`<div class="empty-awards">${text[language].emptyAwards}</div>`;return;}
     container.innerHTML=entries.map(entry=>{
-      const title=entry.title[language],result=entry.result[language];
-      const image=entry.image?`<figure class="award-image"><img src="${entry.image}" alt="${entry.imageAlt[language]}" loading="lazy"></figure>`:`<div class="award-image award-image-empty" role="img" aria-label="${text[language].certificatePlaceholder}"><span>${text[language].certificatePlaceholder}</span></div>`;
-      const source=entry.sourceUrl?`<a class="award-source" href="${entry.sourceUrl}" target="_blank" rel="noreferrer">${language==='zh'?'官方來源':'Official source'} ↗</a>`:`<span class="award-source pending">${text[language].sourcePending}</span>`;
-      return `<article class="award-card">${image}<div class="award-card-content"><p class="award-year">${entry.year}</p><h3>${title}</h3><p class="award-result">${result}</p>${source}</div></article>`;
+      const title=entry.title?.[language]||'',result=entry.result?.[language]||'';
+      const media=Array.isArray(entry.media)?entry.media:(entry.image?[{image:entry.image,original:entry.original,kind:entry.kind,alt:entry.imageAlt,openLabel:entry.openLabel}]:[]);
+      const kindClass=kind=>kind==='photo'?'photo':kind==='award-photo'?'award-photo':'certificate';
+      const artwork=media.length===1?(()=>{const item=media[0],kind=kindClass(item.kind||entry.kind),image=item.image||'',label=item.openLabel?.[language]||title,alt=item.alt?.[language]||item.imageAlt?.[language]||title;return image?`<a class="honors-v0-artwork honors-v0-artwork-${kind}" href="${escapeHTML(item.original||image)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHTML(label)}"><img src="${escapeHTML(image)}" alt="${escapeHTML(alt)}" loading="lazy" decoding="async"></a>`:'';})():media.length>1?`<div class="honors-v0-artwork honors-v0-artwork--gallery" role="group" aria-label="${escapeHTML(title)}">${media.map(item=>{const image=item.image||'',kind=kindClass(item.kind||entry.kind),label=item.openLabel?.[language]||title,alt=item.alt?.[language]||item.imageAlt?.[language]||title;return image?`<a class="honors-v0-media honors-v0-media--${kind}" href="${escapeHTML(item.original||image)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHTML(label)}"><img src="${escapeHTML(image)}" alt="${escapeHTML(alt)}" loading="lazy" decoding="async"></a>`:'';}).join('')}</div>`:'';
+      return `<article class="honors-v0-card" data-award-id="${escapeHTML(entry.id)}">${artwork}<div class="honors-v0-card-copy"><p class="honors-v0-year">${escapeHTML(entry.year)}</p><h3>${escapeHTML(title)}</h3><p class="honors-v0-result">${escapeHTML(result)}</p></div></article>`;
     }).join('');
   });
+}
+function initHonorsLightbox(){
+  const dialog=document.getElementById('honors-lightbox');
+  const enlarged=dialog?.querySelector('.honors-lightbox-image');
+  const closeButton=dialog?.querySelector('.honors-lightbox-close');
+  if(!dialog||!enlarged||typeof dialog.showModal!=='function')return;
+  let returnFocus=null;
+  document.addEventListener('click',event=>{
+    if(!(event.target instanceof Element))return;
+    const trigger=event.target.closest('a[data-lightbox-src]');
+    if(!trigger||event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey||dialog.open)return;
+    event.preventDefault();
+    returnFocus=trigger;
+    const thumb=trigger.querySelector('img');
+    enlarged.src=trigger.dataset.lightboxSrc;
+    enlarged.alt=thumb?.alt||'';
+    dialog.showModal();
+    closeButton?.focus();
+  });
+  closeButton?.addEventListener('click',()=>dialog.close());
+  dialog.addEventListener('click',event=>{
+    if(event.target===dialog)dialog.close();
+  });
+  dialog.addEventListener('close',()=>{
+    enlarged.removeAttribute('src');
+    if(returnFocus?.isConnected)returnFocus.focus({preventScroll:true});
+    returnFocus=null;
+  });
+}
+function initHonorsTabs(){
+  const tablist=document.querySelector('.honors-v0-tabs');
+  if(!tablist)return;
+  const tabs=[...tablist.querySelectorAll('[role="tab"]')];
+  const panels=tabs.map(tab=>document.getElementById(tab.getAttribute('aria-controls'))).filter(Boolean);
+  const activate=(tab,moveFocus=false)=>{
+    if(!tab)return;
+    const activePanelId=tab.getAttribute('aria-controls');
+    tabs.forEach(item=>{
+      const selected=item===tab;
+      item.setAttribute('aria-selected',String(selected));
+      item.tabIndex=selected?0:-1;
+    });
+    panels.forEach(panel=>{panel.hidden=panel.id!==activePanelId;});
+    if(moveFocus)tab.focus();
+  };
+  tablist.addEventListener('click',event=>{
+    const tab=event.target.closest('[role="tab"]');
+    if(tab&&tablist.contains(tab))activate(tab);
+  });
+  tablist.addEventListener('keydown',event=>{
+    const currentIndex=tabs.indexOf(document.activeElement);
+    if(currentIndex<0)return;
+    let nextIndex=null;
+    if(event.key==='ArrowRight')nextIndex=(currentIndex+1)%tabs.length;
+    if(event.key==='ArrowLeft')nextIndex=(currentIndex-1+tabs.length)%tabs.length;
+    if(event.key==='Home')nextIndex=0;
+    if(event.key==='End')nextIndex=tabs.length-1;
+    if(nextIndex!==null){event.preventDefault();activate(tabs[nextIndex],true);}
+  });
+  activate(tabs.find(tab=>tab.getAttribute('aria-selected')==='true')||tabs[0]);
 }
 function renderMetadata(){
   const path=location.pathname;const honors=path.endsWith('honors.html');const journal=path.endsWith('journal.html');
   const title=language==='zh'?(honors?'榮譽榜｜Louis Lin':journal?'文章｜Louis Lin':'關於我｜Louis Lin'):(honors?'Honors | Louis Lin':journal?'Journal | Louis Lin':'About | Louis Lin');
-  const description=language==='zh'?(honors?'林垣志 Louis Lin 的競賽成果與榮譽紀錄。':journal?'林垣志 Louis Lin 的研究筆記、實作紀錄與文章。':'林垣志 Louis Lin 的自我介紹、專業技能、研究經歷與學歷。'):(honors?'Competition results and honors of Yuan-Zhih (Louis) Lin.':journal?'Research notes and articles by Yuan-Zhih (Louis) Lin.':'Profile, skills, research experience, and education of Yuan-Zhih (Louis) Lin.');
-  document.title=title;const desc=document.getElementById('metaDescription');if(desc)desc.content=description;const ogTitle=document.getElementById('ogTitle');if(ogTitle)ogTitle.content=title;const ogDesc=document.getElementById('ogDescription');if(ogDesc)ogDesc.content=description;const locale=document.getElementById('ogLocale');if(locale)locale.content=language==='zh'?'zh_TW':'en_US';
+  const description=language==='zh'?(honors?'林垣志 Louis Lin 的 ICPC 與 TUPC 程式競賽成果、NCPC 決賽參賽紀錄、專題競賽與大學學業獎狀，以及 2024 AI CUP 模型組銅牌。':journal?'林垣志 Louis Lin 的研究筆記、實作紀錄與文章。':'林垣志 Louis Lin 的自我介紹、專業技能、研究經歷與學歷。'):(honors?'Yuan-Zhih (Louis) Lin’s ICPC and TUPC programming results, NCPC final participation record, university project and academic certificates, and 2024 AI CUP Model Development Bronze.':journal?'Research notes and articles by Yuan-Zhih (Louis) Lin.':'Profile, skills, research experience, and education of Yuan-Zhih (Louis) Lin.');
+  document.title=title;const desc=document.getElementById('metaDescription');if(desc)desc.content=description;const ogTitle=document.getElementById('ogTitle');if(ogTitle)ogTitle.content=title;const ogDesc=document.getElementById('ogDescription');if(ogDesc)ogDesc.content=description;const locale=document.getElementById('ogLocale');if(locale)locale.content=language==='zh'?'zh_TW':'en_US';const twitterTitle=document.getElementById('twitterTitle');if(twitterTitle)twitterTitle.content=title;const twitterDescription=document.getElementById('twitterDescription');if(twitterDescription)twitterDescription.content=description;
 }
 function renderTheme(){
   root.dataset.theme=theme;
@@ -276,4 +351,4 @@ contactForm?.addEventListener('submit',event=>{
   window.location.href=mailto;
 });
 const menuToggle=document.getElementById('menuToggle');const mobileNav=document.getElementById('mobileNav');menuToggle?.addEventListener('click',()=>{const open=menuToggle.getAttribute('aria-expanded')==='true';menuToggle.setAttribute('aria-expanded',String(!open));mobileNav.hidden=open;});mobileNav?.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{mobileNav.hidden=true;menuToggle.setAttribute('aria-expanded','false');}));
-renderLanguage();initCat();initResearchVideoCarousel();
+initHonorsTabs();initHonorsLightbox();renderLanguage();initCat();initResearchVideoCarousel();

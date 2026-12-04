@@ -1,37 +1,73 @@
 /*
- * Entries are transcribed from the supplied Chinese CV and are not independently verified.
- * Add an award object here and place its certificate image under assets/awards/.
+ * One object per recognition. Add new records by stage; university entries also use
+ * category: programming | project. Each `media` item is a linked display image.
+ * Add group/event photos to the same record's media array when they become available.
  * stage: high-school | university | graduate
  */
 window.awardsData = [
   {
-    id: 'icip-2026', stage: 'graduate', year: '2026', title: { zh: 'ICIP 2026｜第一作者研究', en: 'ICIP 2026 | First-author research' },
-    result: { zh: '論文接受・待核實', en: 'Accepted · verify' },
-    detail: { zh: '履歷記載：多物件影片編輯研究獲 IEEE International Conference on Image Processing 接受。論文題名、正式刊登狀態與 DOI 待補。', en: 'Resume-listed as accepted to IEEE International Conference on Image Processing. Paper title, publication status, and DOI pending.' },
-    image: '', imageAlt: { zh: 'ICIP 2026 證明文件佔位', en: 'ICIP 2026 evidence placeholder' }, sourceUrl: ''
+    id: 'high-school-principals-award', stage: 'high-school', year: '2019',
+    title: { zh: '校長獎畢業', en: 'Graduated with the Principal’s Award' },
+    result: { zh: '臺中市立沙鹿工業高級中等學校', en: 'Taichung Municipal Shalu Industrial High School' },
+    media: [
+      { image: 'assets/images/shalu-high-school-photo.webp', original: 'assets/images/shalu-high-school-photo.webp', kind: 'photo', alt: { zh: '沙鹿高工畢業典禮合照', en: 'Graduation ceremony group photo at Shalu Industrial High School' }, openLabel: { zh: '開啟高中畢業合照原圖', en: 'Open the original high-school graduation photo' } }
+    ]
   },
   {
-    id: 'aicup-2024', stage: 'graduate', year: '2024', title: { zh: 'AICUP｜跨相機多目標車輛追蹤', en: 'AICUP | Cross-camera multi-object vehicle tracking' },
-    result: { zh: '第 6／286 隊・獎項待核實', en: '6 / 286 teams · awards verify' },
-    detail: { zh: '履歷列出第 6 名／286 隊、銅牌與趨勢科技執行創意獎；獎項名稱及各名次待官方來源確認。', en: 'Resume lists 6th of 286 teams, a bronze medal, and Trend Micro creativity award; exact award wording awaits official confirmation.' },
-    image: '', imageAlt: { zh: 'AICUP 競賽獎狀佔位', en: 'AICUP certificate placeholder' }, sourceUrl: ''
+    id: 'icpc-asia-taipei-2021', stage: 'university', category: 'programming', year: '2021',
+    title: { zh: 'ICPC Asia Taipei Regional', en: 'ICPC Asia Taipei Regional' },
+    result: { zh: '銅牌', en: 'Bronze Medal' },
+    media: [
+      { image: 'assets/awards/大學/程式競賽/ICPC/icpc銅牌獎.jpg', original: 'assets/awards/大學/程式競賽/ICPC/icpc銅牌獎.jpg', kind: 'certificate', alt: { zh: 'ICPC Asia Taipei Regional 銅牌獎狀', en: 'ICPC Asia Taipei Regional Bronze Medal certificate' }, openLabel: { zh: '開啟 ICPC 銅牌獎狀原圖', en: 'Open the original ICPC Bronze Medal certificate' } },
+      // Add future team/venue photos here; multiple items display together in the card.
+    ]
   },
   {
-    id: 'icpc-2021', stage: 'university', year: '2021', title: { zh: 'ICPC Asia Taipei Regional｜程式設計競賽', en: 'ICPC Asia Taipei Regional | Programming contest' },
-    result: { zh: '銅牌・第 53 名', en: 'Bronze · 53rd place' },
-    detail: { zh: '履歷記載賽事銅牌、第 53 名；隊伍名稱與官方結果頁待補。', en: 'Resume-listed as bronze medal, 53rd place; team name and official results page pending.' },
-    image: '', imageAlt: { zh: 'ICPC 獎狀佔位', en: 'ICPC certificate placeholder' }, sourceUrl: ''
+    id: 'campus-innovation-2022', stage: 'university', category: 'project', year: '2022',
+    title: { zh: '校園創意發想提案競賽', en: 'Campus Innovation Proposal Competition' },
+    result: { zh: '特優獎', en: 'Special Excellence Award' },
+    media: [
+      { image: 'assets/awards/previews/university-campus-innovation.jpg', original: 'assets/awards/大學/專題競賽/校園創意發想提案競賽特優獎狀.pdf', kind: 'certificate', alt: { zh: '國立高雄科技大學校園創意發想提案競賽特優獎狀', en: 'Special Excellence certificate, NKUST Campus Innovation Proposal Competition' }, openLabel: { zh: '開啟校園創意發想競賽獎狀 PDF 原件', en: 'Open the original campus innovation award certificate PDF' } }
+    ]
   },
   {
-    id: 'tupc-2021', stage: 'university', year: '2021', title: { zh: '全國科技大專校院程式競賽', en: 'National Collegiate Programming Contest' },
-    result: { zh: '金獎・名次待確認', en: 'Gold · placement to verify' },
-    detail: { zh: '履歷記載獲金獎；不同欄位的名次文字不一致，正式發布前將依獎狀或主辦方公告確認。', en: 'Resume lists a gold award; placement wording differs in the CV and will be verified against the certificate or organizer announcement.' },
-    image: '', imageAlt: { zh: '程式競賽獎狀佔位', en: 'Programming contest certificate placeholder' }, sourceUrl: ''
+    id: 'college-project-2022', stage: 'university', category: 'project', year: '2022',
+    title: { zh: '電資學院專題競賽', en: 'College of Electrical Engineering and Computer Science Project Competition' },
+    result: { zh: '資通訊組佳作', en: 'Honorable Mention · ICT Group' },
+    media: [
+      { image: 'assets/awards/previews/university-college-project.jpg', original: 'assets/awards/大學/專題競賽/榮譽 (競賽)_20220617_手術時間預測系統_110-2電資學院專題競賽-資通訊組佳作.pdf', kind: 'certificate', alt: { zh: '國立高雄科技大學電資學院專題競賽資通訊組佳作獎狀', en: 'Honorable Mention certificate, NKUST EECS Project Competition, ICT Group' }, openLabel: { zh: '開啟電資學院專題競賽獎狀 PDF 原件', en: 'Open the original college project award certificate PDF' } }
+    ]
   },
   {
-    id: 'medical-project-2022', stage: 'university', year: '2022', title: { zh: '醫療決策輔助系統｜大學專題', en: 'Medical decision-support system | Capstone project' },
-    result: { zh: '多項專題競賽成果', en: 'Multiple project awards' },
-    detail: { zh: '履歷列出系專題競賽第二名、院專題競賽佳作、校內創意發想競賽特優，並獲 111 年度國科會大專生研究計畫補助。', en: 'Resume lists department 2nd place, faculty honorable mention, university innovation award, and NSTC undergraduate research funding.' },
-    image: '', imageAlt: { zh: '醫療專題獎狀佔位', en: 'Medical project award placeholder' }, sourceUrl: ''
+    id: 'ict-innovation-2022', stage: 'university', category: 'project', year: '2022',
+    title: { zh: '第 27 屆大專校院資訊應用服務創新競賽', en: '27th International ICT Innovative Services Awards' },
+    result: { zh: '佳作', en: 'Excellent Work' },
+    media: [
+      { image: 'assets/awards/previews/university-ict-innovation.jpg', original: 'assets/awards/大學/專題競賽/第27屆大專校院資訊應用服務創新競賽佳作.pdf', kind: 'certificate', alt: { zh: '第 27 屆大專校院資訊應用服務創新競賽佳作獎狀', en: 'Excellent Work certificate, 27th International ICT Innovative Services Awards' }, openLabel: { zh: '開啟資訊應用服務創新競賽獎狀 PDF 原件', en: 'Open the original ICT Innovative Services award certificate PDF' } }
+    ]
+  },
+  {
+    id: 'department-project-2022', stage: 'university', category: 'project', year: '2022',
+    title: { zh: '電腦與通訊工程系專題競賽', en: 'Department of Computer and Communication Engineering Project Competition' },
+    result: { zh: '第二名', en: 'Second Place' },
+    media: [
+      { image: 'assets/awards/previews/university-department-project.jpg', original: 'assets/awards/大學/專題競賽/系專題第二名獎狀.pdf', kind: 'certificate', alt: { zh: '國立高雄科技大學電腦與通訊工程系專題競賽第二名獎狀', en: 'Second Place certificate, NKUST Department Project Competition' }, openLabel: { zh: '開啟系專題競賽獎狀 PDF 原件', en: 'Open the original department project award certificate PDF' } }
+    ]
+  },
+  {
+    id: 'interdisciplinary-competition-2022', stage: 'university', category: 'project', year: '2022',
+    title: { zh: '全國大專校院智慧創新暨跨域整合創作競賽', en: 'National Intelligent Innovation and Interdisciplinary Creation Contest' },
+    result: { zh: '值得注目獎', en: 'Noteworthy Award' },
+    media: [
+      { image: 'assets/awards/previews/university-interdisciplinary.jpg', original: 'assets/awards/大學/專題競賽/跨域整合競賽_40292_值得注目獎.PDF', kind: 'certificate', alt: { zh: '全國大專校院智慧創新暨跨域整合創作競賽值得注目獎獎狀', en: 'Noteworthy Award certificate, National Intelligent Innovation and Interdisciplinary Creation Contest' }, openLabel: { zh: '開啟跨域整合競賽獎狀 PDF 原件', en: 'Open the original interdisciplinary contest award certificate PDF' } }
+    ]
+  },
+  {
+    id: 'aicup-model-bronze-2024', stage: 'graduate', year: '2024',
+    title: { zh: '教育部 2024 AI CUP', en: 'Ministry of Education · 2024 AI CUP' },
+    result: { zh: '模型組・銅牌／第三名', en: 'Model Development Session · Bronze / Third Place' },
+    media: [
+      { image: 'assets/awards/previews/graduate-aicup-bronze.jpg', original: 'assets/awards/academic/aicup-bronze-certificate-public.jpg', kind: 'award-photo', alt: { zh: '教育部 2024 AI CUP 跨相機多目標車輛追蹤競賽模型組銅牌獎狀', en: 'Ministry of Education 2024 AI CUP cross-camera multi-target vehicle tracking Bronze certificate, Model Development Session' }, openLabel: { zh: '開啟已遮蔽識別字號的 AI CUP 銅牌獎狀', en: 'Open the AI CUP Bronze certificate with its identifier redacted' } }
+    ]
   }
 ];
