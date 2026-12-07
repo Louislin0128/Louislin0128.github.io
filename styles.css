@@ -1481,3 +1481,373 @@ html[lang="zh-Hant"] .about-page .contact-title { font-style: italic; }
   .honors-v0-page a.honors-project-proof,
   .honors-v0-page a.honors-academic-proof { transition: none !important; }
 }
+
+
+/* Competition Archive — scoped exclusively to the programming-competition category. */
+.honors-v0-page .honors-programming-category .honors-series {
+  margin: clamp(27px, 3.5vw, 38px) 0 0;
+  padding: 0;
+  color: var(--honors-ink);
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+.honors-v0-page .honors-programming-category .honors-series-heading {
+  display: flex;
+  align-items: baseline;
+  margin: 0 0 14px;
+  padding: 0 0 10px;
+  border-bottom: 1px solid var(--line);
+}
+.honors-v0-page .honors-programming-category .honors-series-heading h4 {
+  margin: 0;
+  color: var(--honors-ink);
+  font: 600 clamp(20px, 2.3vw, 27px)/1.35 var(--serif);
+  text-wrap: pretty;
+}
+.honors-v0-page .honors-programming-category .honors-achievement-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 15px;
+}
+.honors-v0-page .honors-programming-category .honors-achievement-grid--icpc > .honors-achievement--featured {
+  grid-column: 1 / -1;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto auto;
+  align-items: stretch;
+}
+.honors-v0-page .honors-programming-category .honors-achievement-grid--single {
+  grid-template-columns: minmax(0, 1fr);
+}
+.honors-v0-page .honors-programming-category .honors-achievement {
+  display: grid;
+  min-width: 0;
+  grid-template-rows: minmax(0, 1fr) auto;
+  overflow: hidden;
+  color: var(--honors-ink);
+  background: var(--honors-surface);
+  border: 1px solid var(--line);
+  box-shadow: 0 5px 18px color-mix(in srgb, var(--ink) 6%, transparent);
+}
+.honors-v0-page .honors-programming-category .honors-achievement-media {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: stretch;
+  gap: 10px;
+  padding: 11px;
+  background: var(--honors-backplate);
+}
+.honors-v0-page .honors-programming-category .honors-achievement-media--icpc-feature {
+  grid-template-columns: minmax(0, 1.35fr) minmax(180px, .65fr);
+  gap: 12px;
+  padding: 13px;
+}
+.honors-v0-page .honors-programming-category .honors-achievement-media--photo-proof {
+  grid-template-columns: minmax(0, 1.25fr) minmax(110px, .75fr);
+}
+.honors-v0-page .honors-programming-category .honors-achievement-media--ncpc {
+  grid-template-columns: minmax(0, 1fr) minmax(150px, .28fr);
+  align-items: stretch;
+  min-height: 250px;
+}
+.honors-v0-page .honors-programming-category .honors-achievement-media .honors-artwork {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 150px;
+  padding: 0;
+  overflow: hidden;
+  background: var(--honors-surface);
+  border: 1px solid var(--honors-edge);
+  box-shadow: none;
+}
+.honors-v0-page .honors-programming-category .honors-artwork--photo {
+  aspect-ratio: 16 / 10;
+}
+.honors-v0-page .honors-programming-category .honors-artwork--photo img {
+  object-fit: cover;
+}
+.honors-v0-page .honors-programming-category .honors-artwork--certificate {
+  aspect-ratio: 16 / 10;
+  background: var(--honors-mat);
+}
+.honors-v0-page .honors-programming-category .honors-artwork--certificate img {
+  object-fit: contain;
+  padding: 7px;
+  background: var(--honors-mat);
+}
+.honors-v0-page .honors-programming-category .honors-artwork--award-photo {
+  aspect-ratio: 16 / 10;
+  background: var(--honors-backplate);
+}
+.honors-v0-page .honors-programming-category .honors-artwork--award-photo img {
+  object-fit: contain;
+  padding: 8px;
+  background: var(--honors-backplate);
+}
+.honors-v0-page .honors-programming-category .honors-proof-stack {
+  display: grid;
+  min-width: 0;
+  min-height: 0;
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 9px;
+}
+.honors-v0-page .honors-programming-category .honors-proof-stack--single {
+  grid-template-rows: minmax(0, 1fr);
+}
+.honors-v0-page .honors-programming-category .honors-proof-stack .honors-artwork {
+  min-height: 0;
+  aspect-ratio: auto;
+}
+.honors-v0-page .honors-programming-category .honors-achievement-copy {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 14px;
+  min-width: 0;
+  padding: 10px 14px 12px;
+  color: var(--honors-ink);
+  border-top: 1px solid var(--line);
+}
+.honors-v0-page .honors-programming-category .honors-display-year {
+  flex: 0 0 auto;
+  margin: 0;
+  color: #8C6728 !important;
+  font: 10px/1.5 var(--mono);
+  letter-spacing: .035em;
+}
+.honors-v0-page .honors-programming-category .honors-achievement-copy h5 {
+  margin: 0;
+  color: var(--honors-ink);
+  font: 600 clamp(18px, 2vw, 24px)/1.28 var(--serif);
+  text-wrap: pretty;
+}
+.honors-v0-page .honors-programming-category .honors-achievement--featured .honors-achievement-copy {
+  gap: 10px 18px;
+  padding: 11px 17px 13px;
+}
+.honors-v0-page .honors-programming-category .honors-achievement--featured .honors-achievement-copy h5 {
+  font-size: clamp(27px, 3.5vw, 40px);
+}
+.honors-v0-page .honors-programming-category .honors-ncpc-pdf-link {
+  display: grid;
+  min-width: 0;
+  min-height: 44px;
+  place-items: center;
+  align-content: center;
+  padding: 12px;
+  color: var(--ink);
+  background: var(--honors-surface);
+  border: 1px solid var(--honors-edge);
+  font: 600 12px/1.5 var(--sans);
+  text-align: center;
+  transition: background .2s var(--ease), border-color .2s var(--ease);
+}
+.honors-v0-page .honors-programming-category .honors-ncpc-pdf-link:hover {
+  background: var(--honors-sky-wash);
+  border-color: color-mix(in srgb, var(--sky) 55%, var(--line));
+}
+@media (max-width: 900px) {
+  .honors-v0-page .honors-programming-category .honors-achievement-grid {
+    gap: 12px;
+  }
+  .honors-v0-page .honors-programming-category .honors-achievement-media--icpc-feature {
+    grid-template-columns: minmax(0, 1.25fr) minmax(155px, .75fr);
+  }
+}
+@media (max-width: 640px) {
+  .honors-v0-page .honors-programming-category .honors-series {
+    margin-top: 28px;
+    padding: 0;
+  }
+  .honors-v0-page .honors-programming-category .honors-series-heading {
+    margin-bottom: 12px;
+    padding-bottom: 9px;
+  }
+  .honors-v0-page .honors-programming-category .honors-series-heading h4 {
+    font-size: 21px;
+  }
+  .honors-v0-page .honors-programming-category .honors-achievement-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 11px;
+  }
+  .honors-v0-page .honors-programming-category .honors-achievement-grid--icpc > .honors-achievement--featured {
+    grid-column: auto;
+  }
+  .honors-v0-page .honors-programming-category .honors-achievement-media--icpc-feature {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+    padding: 8px;
+  }
+  .honors-v0-page .honors-programming-category .honors-achievement-media--icpc-feature .honors-artwork--photo {
+    min-height: 205px;
+    aspect-ratio: 16 / 10;
+  }
+  .honors-v0-page .honors-programming-category .honors-achievement-media--icpc-feature .honors-proof-stack {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: minmax(0, 1fr);
+    gap: 8px;
+  }
+  .honors-v0-page .honors-programming-category .honors-achievement-media--photo-proof {
+    grid-template-columns: minmax(0, 1.15fr) minmax(95px, .85fr);
+    gap: 8px;
+    padding: 8px;
+  }
+  .honors-v0-page .honors-programming-category .honors-achievement-media--photo-proof .honors-artwork--photo {
+    min-height: 165px;
+  }
+  .honors-v0-page .honors-programming-category .honors-achievement-media--ncpc {
+    grid-template-columns: minmax(0, 1fr) minmax(96px, .34fr);
+    min-height: 190px;
+  }
+  .honors-v0-page .honors-programming-category .honors-achievement-copy,
+  .honors-v0-page .honors-programming-category .honors-achievement--featured .honors-achievement-copy {
+    gap: 8px 12px;
+    padding: 9px 12px 11px;
+  }
+  .honors-v0-page .honors-programming-category .honors-achievement--featured .honors-achievement-copy h5 {
+    font-size: 28px;
+  }
+  .honors-v0-page .honors-programming-category .honors-ncpc-pdf-link {
+    padding: 8px;
+    font-size: 11px;
+  }
+}
+@media (max-width: 390px) {
+  .honors-v0-page .honors-programming-category .honors-achievement-media--photo-proof {
+    grid-template-columns: minmax(0, 1.05fr) minmax(85px, .95fr);
+    gap: 7px;
+  }
+  .honors-v0-page .honors-programming-category .honors-achievement-copy {
+    gap: 7px 10px;
+  }
+}
+
+
+/* Approved high-school, graduate awards, and TUPC visual hierarchy. */
+.honors-v0-page .honors-highschool-category,
+.honors-v0-page .honors-master-category { min-width: 0; }
+.honors-v0-page .honors-highschool-opening {
+  display: grid; grid-template-columns: minmax(0, .78fr) minmax(0, 1fr); align-items: center; gap: clamp(18px, 3vw, 32px);
+  margin: 0 0 18px; padding: clamp(12px, 2vw, 18px); background: var(--honors-surface); border: 1px solid var(--honors-edge);
+  box-shadow: 0 8px 22px color-mix(in srgb, var(--ink) 6%, transparent);
+}
+.honors-v0-page .honors-highschool-opening .honors-artwork { aspect-ratio: 16 / 8; min-height: 140px; }
+.honors-v0-page .honors-highschool-opening-copy { padding: 10px 12px; }
+.honors-v0-page .honors-highschool-opening-copy h3 { margin: 0; color: var(--honors-ink); font: 600 clamp(21px, 2.3vw, 29px)/1.3 var(--serif); }
+.honors-v0-page .honors-highschool-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 15px; }
+.honors-v0-page .honors-highschool-card {
+  display: grid; min-width: 0; overflow: hidden; color: var(--honors-ink); background: var(--honors-surface); border: 1px solid var(--honors-edge);
+  box-shadow: 0 5px 18px color-mix(in srgb, var(--ink) 6%, transparent);
+}
+.honors-v0-page .honors-highschool-card--feature { border-top: 3px solid color-mix(in srgb, var(--gold) 72%, var(--sky)); }
+.honors-v0-page .honors-highschool-media { display: grid; grid-template-columns: minmax(0, 1fr); min-width: 0; gap: 9px; padding: 10px; background: var(--honors-backplate); }
+.honors-v0-page .honors-highschool-media--pair { grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); }
+.honors-v0-page .honors-highschool-media .honors-artwork { width: 100%; min-width: 0; min-height: 185px; aspect-ratio: 16 / 10; padding: 0; overflow: hidden; border: 1px solid var(--honors-edge); box-shadow: none; }
+.honors-v0-page .honors-highschool-media .honors-artwork--certificate { aspect-ratio: 4 / 3; background: var(--honors-mat); }
+.honors-v0-page .honors-highschool-media img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.honors-v0-page .honors-highschool-media .honors-artwork--certificate img { object-fit: contain; padding: 7px; background: var(--honors-mat); }
+.honors-v0-page .honors-highschool-copy { padding: 12px 15px 15px; border-top: 1px solid var(--line); }
+.honors-v0-page .honors-highschool-copy h4 { margin: 0; color: var(--honors-ink); font: 600 clamp(17px, 1.65vw, 21px)/1.4 var(--serif); text-wrap: pretty; }
+.honors-v0-page .honors-highschool-copy > p:not(.honors-display-year) { margin: 6px 0 0; color: var(--honors-copy); font: 12px/1.55 var(--sans); }
+.honors-v0-page .honors-highschool-copy .honors-display-year { margin: 0 0 6px; color: #8C6728 !important; font: 10px/1.5 var(--mono); letter-spacing: .04em; }
+.honors-v0-page .honors-highschool-card--study { grid-template-columns: minmax(0, .72fr) minmax(0, 1fr); align-items: stretch; border-left: 3px solid var(--sky); }
+.honors-v0-page .honors-highschool-card--study .honors-highschool-media { padding: 8px; }
+.honors-v0-page .honors-highschool-card--study .honors-highschool-media .honors-artwork { min-height: 135px; aspect-ratio: 1.25; }
+.honors-v0-page .honors-highschool-card--study .honors-highschool-copy { align-self: center; border-top: 0; }
+
+/* Keep the existing competition section sequence and TUPC's chronological 2×2 grid. */
+.honors-v0-page .honors-programming-category .honors-achievement-grid--icpc > .honors-achievement--featured {
+  grid-template-columns: minmax(0, 1.55fr) minmax(225px, .72fr); grid-template-rows: auto; align-items: stretch;
+}
+.honors-v0-page .honors-programming-category .honors-achievement-media--icpc-feature { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); }
+.honors-v0-page .honors-programming-category .honors-achievement--featured .honors-achievement-copy { align-self: center; border-top: 0; border-left: 1px solid var(--line); }
+.honors-v0-page .honors-programming-category .honors-achievement-grid--tupc { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.honors-v0-page .honors-programming-category .honors-achievement--tupc-lead { border-top: 3px solid color-mix(in srgb, var(--gold) 72%, var(--sky)); }
+.honors-v0-page .honors-programming-category .honors-achievement--tupc-lead .honors-achievement-copy h5 { font-size: clamp(23px, 2.6vw, 31px); }
+.honors-v0-page .honors-programming-category .honors-achievement--tupc-lead .honors-artwork--photo { aspect-ratio: 4 / 3; }
+.honors-v0-page .honors-programming-category .honors-achievement--tupc-compact { align-self: start; grid-template-rows: auto auto; }
+.honors-v0-page .honors-programming-category .honors-achievement--tupc-compact .honors-achievement-media { min-height: 190px; }
+.honors-v0-page .honors-programming-category .honors-achievement--tupc-compact .honors-artwork--certificate { min-height: 170px; }
+
+.honors-v0-page .honors-master-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); align-items: start; gap: 16px; }
+.honors-v0-page .honors-master-card { min-width: 0; overflow: hidden; background: var(--honors-surface); border: 1px solid var(--honors-edge); box-shadow: 0 7px 20px color-mix(in srgb, var(--ink) 7%, transparent); }
+.honors-v0-page .honors-master-card--bronze { border-top: 3px solid var(--gold); }
+.honors-v0-page .honors-master-card--creativity { border-top: 3px solid var(--sky); }
+.honors-v0-page .honors-master-copy { padding: 15px 18px 13px; }
+.honors-v0-page .honors-master-copy h4 { margin: 0; color: var(--honors-ink); font: 600 clamp(20px, 2.2vw, 28px)/1.35 var(--serif); text-wrap: pretty; }
+.honors-v0-page .honors-master-copy > p:not(.honors-display-year) { margin: 6px 0 0; color: var(--honors-copy); font: 12px/1.55 var(--sans); }
+.honors-v0-page .honors-master-copy .honors-display-year { margin: 0 0 6px; color: #8C6728 !important; font: 10px/1.5 var(--mono); letter-spacing: .05em; }
+.honors-v0-page .honors-master-media { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); align-items: stretch; gap: 10px; padding: 10px; background: var(--honors-backplate); }
+.honors-v0-page .honors-master-media .honors-artwork { display: grid; width: 100%; min-width: 0; min-height: 220px; aspect-ratio: 4 / 3; padding: 0; overflow: hidden; background: var(--honors-mat); border: 1px solid var(--honors-edge); box-shadow: none; }
+.honors-v0-page .honors-master-media img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.honors-v0-page .honors-master-media .honors-artwork--certificate img { object-fit: contain; padding: 8px; background: var(--honors-mat); }
+.honors-v0-page .honors-master-media--single { grid-template-columns: minmax(0, 1fr); }
+.honors-v0-page .honors-master-media--single .honors-master-proof { min-height: 270px; aspect-ratio: 3 / 2; }
+.honors-v0-page .honors-master-media--single .honors-master-proof img { object-fit: contain; padding: 6px; }
+
+@media (max-width: 900px) {
+  .honors-v0-page .honors-highschool-media--pair { grid-template-columns: minmax(0, 1fr); }
+  .honors-v0-page .honors-highschool-media--pair .honors-artwork { min-height: 230px; }
+  .honors-v0-page .honors-master-grid { grid-template-columns: minmax(0, 1fr); }
+  .honors-v0-page .honors-master-media .honors-artwork { min-height: 260px; }
+}
+@media (max-width: 640px) {
+  .honors-v0-page .honors-highschool-opening { grid-template-columns: minmax(0, 1fr); gap: 7px; padding: 10px; }
+  .honors-v0-page .honors-highschool-opening .honors-artwork { min-height: 170px; aspect-ratio: 16 / 9; }
+  .honors-v0-page .honors-highschool-opening-copy { padding: 7px 5px 9px; }
+  .honors-v0-page .honors-highschool-grid { grid-template-columns: minmax(0, 1fr); gap: 11px; }
+  .honors-v0-page .honors-highschool-media--pair { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); }
+  .honors-v0-page .honors-highschool-media--pair .honors-artwork { min-height: 165px; }
+  .honors-v0-page .honors-highschool-card--study { grid-template-columns: minmax(0, .72fr) minmax(0, 1fr); }
+  .honors-v0-page .honors-highschool-card--study .honors-highschool-media .honors-artwork { min-height: 115px; }
+  .honors-v0-page .honors-programming-category .honors-achievement-grid--icpc > .honors-achievement--featured { grid-template-columns: minmax(0, 1fr); }
+  .honors-v0-page .honors-programming-category .honors-achievement--featured .honors-achievement-copy { border-top: 1px solid var(--line); border-left: 0; }
+  .honors-v0-page .honors-programming-category .honors-achievement-media--icpc-feature { grid-template-columns: minmax(0, 1fr); }
+  .honors-v0-page .honors-programming-category .honors-achievement-grid--tupc { grid-template-columns: minmax(0, 1fr); }
+  .honors-v0-page .honors-programming-category .honors-achievement--tupc-compact { align-self: stretch; }
+  .honors-v0-page .honors-programming-category .honors-achievement--tupc-compact .honors-achievement-media { min-height: 160px; }
+  .honors-v0-page .honors-programming-category .honors-achievement--tupc-lead .honors-achievement-copy h5 { font-size: 25px; }
+  .honors-v0-page .honors-master-media { grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); gap: 7px; padding: 8px; }
+  .honors-v0-page .honors-master-media .honors-artwork { min-height: 170px; }
+  .honors-v0-page .honors-master-media--single .honors-master-proof { min-height: 200px; }
+  .honors-v0-page .honors-master-copy { padding: 13px 14px 11px; }
+}
+@media (max-width: 390px) {
+  .honors-v0-page .honors-highschool-media--pair { grid-template-columns: minmax(0, 1fr); }
+  .honors-v0-page .honors-highschool-card--study { grid-template-columns: minmax(0, .65fr) minmax(0, 1fr); }
+}
+
+/* Desktop high-school cards: normalize media height so certificate proportions do not create oversized rows. */
+@media (min-width: 901px) {
+  .honors-v0-page .honors-highschool-grid > .honors-highschool-card:not(.honors-highschool-card--study) .honors-highschool-media {
+    height: clamp(245px, 20vw, 285px);
+    box-sizing: border-box;
+  }
+  .honors-v0-page .honors-highschool-grid > .honors-highschool-card:not(.honors-highschool-card--study) .honors-highschool-media .honors-artwork {
+    height: 100%;
+    min-height: 0;
+    aspect-ratio: auto;
+  }
+  .honors-v0-page .honors-highschool-grid > .honors-highschool-card--study {
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+  }
+  .honors-v0-page .honors-highschool-grid > .honors-highschool-card--study .honors-highschool-media {
+    height: clamp(245px, 20vw, 285px);
+    box-sizing: border-box;
+  }
+  .honors-v0-page .honors-highschool-grid > .honors-highschool-card--study .honors-highschool-media .honors-artwork {
+    height: 100%;
+    min-height: 0;
+    aspect-ratio: auto;
+  }
+  .honors-v0-page .honors-highschool-grid > .honors-highschool-card--study .honors-highschool-copy {
+    align-self: stretch;
+    border-top: 1px solid var(--line);
+  }
+}
