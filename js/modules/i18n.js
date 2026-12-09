@@ -1,7 +1,6 @@
 import { text } from './translations.js';
 import { getLanguage, setLanguage, subscribeLanguage } from './state.js';
 import { preserveViewport } from './utils.js';
-// import { renderAwards } from './awards-renderer.js';
 import { renderTheme } from './theme.js';
 
 function renderMetadata(language) {
@@ -37,7 +36,6 @@ export function renderLanguage() {
   });
   document.querySelectorAll('input[name="site-language"]').forEach(input => { input.checked = input.value === language; });
   renderMetadata(language);
-  // renderAwards(language);
   renderTheme();
 }
 
